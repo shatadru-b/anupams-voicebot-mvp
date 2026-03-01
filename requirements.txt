@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+livekit
+livekit-api
+livekit-agents
+livekit-plugins-silero
+edge-tts
+soundfile
+google-generativeai
+faster-whisper
+scipy
+python-dotenv
+pandas
+openpyxl
